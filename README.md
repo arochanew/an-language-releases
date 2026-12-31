@@ -2,7 +2,7 @@
 
 แอป Android แปลภาษาไทยกับอังกฤษ จีน ญี่ปุ่น เกาหลี และรัสเซีย คุยโต้ตอบด้วยเสียงได้ หลังโหลดภาษาครั้งแรกแล้วใช้โดยไม่ต้องต่อเน็ต
 
-**[โหลดเวอร์ชัน 0.6.5 (81 MB)](https://raw.githubusercontent.com/arochanew/an-language-releases/main/an-language-0.6.5.apk)**
+**[โหลดเวอร์ชัน 0.6.6 (81 MB)](https://raw.githubusercontent.com/arochanew/an-language-releases/main/an-language-0.6.6.apk)**
 
 เปิดไฟล์ที่โหลดมาแล้วกดติดตั้ง ถ้าเครื่องถาม ให้อนุญาตการติดตั้งจากแอปที่ใช้เปิดไฟล์ก่อน
 
