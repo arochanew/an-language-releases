@@ -1,8 +1,8 @@
 {
-  "build": 12,
-  "version": "0.6.6",
-  "apk": "https://raw.githubusercontent.com/arochanew/an-language-releases/main/an-language-0.6.6.apk",
-  "bytes": 80995083,
-  "sha256": "36c067d39c8a34d92fad801ff2e6ff47c457b56df75f9c246a5c34c25bc12b61",
-  "notes": "หน้าตาใหม่ ฉากตกปลาขยับได้และเปลี่ยนตามเวลาจริง ปุ่มไมค์เป็นทุ่นลอยน้ำ"
+  "build": 13,
+  "version": "0.6.7",
+  "apk": "https://raw.githubusercontent.com/arochanew/an-language-releases/main/an-language-0.6.7.apk",
+  "bytes": 81084999,
+  "sha256": "0a547354e8530ad63d389e45f2bf269cae3cd7ca0194e5ac4127000f47550ab5",
+  "notes": "แปลประโยคที่ใช้บ่อยตอนเดินทางแม่นขึ้น เช่น ถามราคา ถามทาง สั่งอาหาร และเหตุฉุกเฉิน"
 }
